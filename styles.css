@@ -1,0 +1,145 @@
+body {
+    display: block;
+    width: 1920px;
+    margin: 0 auto;
+    background:#091d36;
+}
+
+.piano{
+    display: block;
+    height: 2000px;
+    position: relative;
+    justify-content: center;
+}
+
+.piano-button{
+    display: flex;
+}
+
+.piano-button-notes{
+    height: 74px;
+    width:320px ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    background: #345469;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+}
+
+.piano-button-letter{
+    height: 74px;
+    width:320px ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    background: #345469;
+    border: 1px solid #FFFFFF;
+    color: #FFFFFF;
+}
+
+.piano-digital{
+    display: flex;
+}
+
+.piano-digital-white-c{
+    width: 72px;
+    height: 270px;
+    border-radius: 0 0 10px 10px;
+    border: 1px solid #250466;
+    background:  #cdcac3;
+    margin: 4px;
+    position: absolute;
+    z-index: 1;
+}
+
+.piano-digital-white-d{
+    width: 72px;
+    height: 270px;
+    border-radius: 0 0 10px 10px;
+    border: 1px solid #250466;
+    background:  #cdcac3;
+    margin: 4px 0 0 84px;
+    position: absolute;
+    z-index: 1;
+}
+
+.piano-digital-white-e{
+    width: 72px;
+    height: 270px;
+    border-radius: 0 0 10px 10px;
+    border: 1px solid #250466;
+    background:  #cdcac3;
+    position: absolute;
+    z-index: 1;
+    margin: 4px 0 0 164px;
+}
+
+.piano-digital-white-f{
+    width: 72px;
+    height: 270px;
+    border-radius: 0 0 10px 10px;
+    border: 1px solid #250466;
+    background:  #cdcac3;
+    margin: 4px 0 0 244px;
+    position: absolute;
+    z-index: 1;
+}
+
+.piano-digital-white-g{
+    width: 72px;
+    height: 270px;
+    border-radius: 0 0 10px 10px;
+    border: 1px solid #250466;
+    background:  #cdcac3;
+    position: absolute;
+    z-index: 1;
+    margin: 4px 0 0 324px;
+}
+
+.piano-digital-white-a{
+    width: 72px;
+    height: 270px;
+    border-radius: 0 0 10px 10px;
+    border: 1px solid #250466;
+    background:  #cdcac3;
+    position: absolute;
+    z-index: 1;
+    margin: 4px 0 0 404px;
+}
+
+.piano-digital-white-b{
+    width: 72px;
+    height: 270px;
+    border-radius: 0 0 10px 10px;
+    border: 1px solid #250466;
+    background:  #cdcac3;
+    position: absolute;
+    z-index: 1;
+    margin: 4px 0 0 484px;
+}
+
+.piano-digital-dark{
+    margin: 0 27px 0 0;
+    width: 54px;
+    height: 175px;
+    border-radius:0 0 10px 10px;
+    background: #091d36;
+
+}
+
+.piano-digital-left{
+    display: flex;
+    position: absolute;
+    z-index:2 ;
+    margin: 0 0 0 54px;
+}
+
+.piano-digital-right{
+    display: flex;
+    position: absolute;
+    z-index:2 ;
+    margin: 0 0 0 294px;
+}
